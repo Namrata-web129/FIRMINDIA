@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+joblib
+wikipedia
+requests
+streamlit
+langchain
+langgraph
+sentence-transformers
+fastapi
+uvicorn
+google-genai
